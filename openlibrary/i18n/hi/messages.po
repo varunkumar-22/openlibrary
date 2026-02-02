@@ -949,6 +949,10 @@ msgid "Sign Up"
 msgstr "साइन अप"
 
 #: account/create.html:21
+msgid "Get your free Open Library card and borrow digital books from the nonprofit Internet Archive"
+msgstr "अपना निःशुल्क ओपन लाइब्रेरी कार्ड प्राप्त करें और गैर-लाभकारी संस्था इंटरनेट आर्काइव से डिजिटल पुस्तकें उधार लें।"
+
+#: account/create.html:21
 msgid "Complete the form below to create a new Internet Archive account."
 msgstr "नया इंटरनेट आर्काइव अकाउंट बनाने के लिए नीचे दिया गया फ़ॉर्म पूरा करें।"
 
@@ -961,7 +965,7 @@ msgid "Your URL"
 msgstr "आपका URL"
 
 #: account/create.html:60
-msgid "screenname"
+msgid "Screen Name"
 msgstr "स्क्रीन नाम"
 
 #: account/create.html:77
@@ -3055,6 +3059,67 @@ msgid_plural "%(count)s Books"
 msgstr[0] "%(count)s पुस्तक"
 msgstr[1] "%(count)s पुस्तकें"
 
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Art"
+msgstr "कला"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Science Fiction"
+msgstr "विज्ञान कथा"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Fantasy"
+msgstr "काल्पनिक साहित्य"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Biographies"
+msgstr "जीवनी"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Recipes"
+msgstr "रेसिपी"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Romance"
+msgstr "रोमांस"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Textbooks"
+msgstr "पाठ्यपुस्तकें"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Children"
+msgstr "बच्चों की किताबें"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "History"
+msgstr "इतिहास"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Medicine"
+msgstr "चिकित्सा"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Religion"
+msgstr "धर्म"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Mystery and Detective Stories"
+msgstr "रहस्य और जासूसी कहानियाँ"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Plays"
+msgstr "नाटक"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Music"
+msgstr "संगीत"
+
+#: openlibrary/plugins/openlibrary/home.py
+msgid "Science"
+msgstr "विज्ञान"
+
 #: home/index.html:8 home/welcome.html:9
 msgid "Welcome to Open Library"
 msgstr "ओपन लाइब्रेरी में आपका स्वागत है"
@@ -3159,6 +3224,14 @@ msgstr "मुफ़्त लाइब्रेरी की किताबे
 msgid "Millions of books available through Controlled Digital Lending"
 msgstr "नियंत्रित डिजिटल ऋण के माध्यम से लाखों किताबें उपलब्ध हैं"
 
+#: home/welcome.html:23
+msgid "Set a Yearly Reading Goal"
+msgstr "एक वार्षिक रीडिंग गोल्ड सेट करें"
+
+#: home/welcome.html:24
+msgid "Learn how to set a yearly reading goal and track what you read"
+msgstr "वार्षिक पठन लक्ष्य निर्धारित करने और अपने द्वारा पढ़ी गई सामग्री को ट्रैक करने का तरीका जानें"
+
 #: home/welcome.html:40
 msgid "Keep Track of your Favorite Books"
 msgstr "अपनी पसंदीदा किताबों पर नज़र रखें"
@@ -3190,6 +3263,14 @@ msgstr "एक ओपन लाइब्रेरियन बनें"
 #: home/welcome.html:83
 msgid "Dozens of ways you can help improve the library"
 msgstr "लाइब्रेरी को बेहतर बनाने में आप दर्जनों तरीकों से मदद कर सकते हैं"
+
+#: home/welcome.html:69
+msgid "Volunteer at Open Library"
+msgstr "ओपन लाइब्रेरी में वॉल्न्यूटर बनें"
+
+#: home/welcome.html:70
+msgid "Discover opportunities to improve the library"
+msgstr "ओपन लाइब्रेरी को बेहतर बनाने के लिए अनुभवों का खोजें"
 
 #: home/welcome.html:96
 msgid "Send us feedback"
